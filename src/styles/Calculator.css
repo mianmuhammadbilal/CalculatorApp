@@ -1,0 +1,141 @@
+/* ----- General Layout ----- */
+.calculator-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #1e1e1e;
+  color: white;
+  min-height: 100vh;
+  padding: 20px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.history-section {
+  width: 320px;
+  background: #2b2b2b;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  overflow-y: auto;
+  max-height: 150px;
+}
+
+.history-section h3 {
+  margin: 0 0 10px 0;
+  font-size: 16px;
+  text-align: center;
+}
+
+.history-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.history-section li {
+  padding: 4px 6px;
+  font-size: 14px;
+  border-bottom: 1px solid #3c3c3c;
+  cursor: pointer;
+}
+
+.empty-history {
+  text-align: center;
+  color: #888;
+}
+
+.calc-body {
+  width: 320px;
+  background: #333;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #0004;
+  padding: 15px;
+}
+
+/* ----- Display ----- */
+.display {
+  background: #111;
+  color: #fff;
+  text-align: right;
+  border-radius: 6px;
+  padding: 10px;
+  margin-bottom: 10px;
+  min-height: 60px;
+}
+
+.expression {
+  font-size: 20px;
+  color: #ccc;
+}
+
+.result {
+  font-size: 28px;
+  font-weight: bold;
+  color: #4fd1c5;
+}
+
+/* ----- Buttons ----- */
+.button-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.calc-btn {
+  background: #2d2d2d;
+  border: none;
+  border-radius: 6px;
+  padding: 16px;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.calc-btn:hover {
+  background: #444;
+}
+
+.calc-btn:active {
+  background: #555;
+}
+
+.calc-btn[value=\"=\"] {
+  background: #0078d7;
+  color: white;
+}
+
+.calc-btn[value=\"=\"]:hover {
+  background: #1088e8;
+}
+
+.calc-btn[value=\"C\"] {
+  background: #d9534f;
+}
+
+.calc-btn[value=\"C\"]:hover {
+  background: #e55b56;
+}
+
+/* ---- Clear Button for History ---- */
+.history-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.clear-btn {
+  background: #d9534f;
+  border: none;
+  color: white;
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.clear-btn:hover {
+  background: #e55b56;
+}
